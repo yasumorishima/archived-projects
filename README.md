@@ -77,3 +77,27 @@ AI と Blockchain 技術を組み合わせた先進的な取り組みへの参�
 - **説明:** Udemyコース「JavaScriptとHTMLで、レトロ風RPGを作る講座」で作成したゲーム。タイトル画面、マップ移動、戦闘などの機能を持つレトロ風RPG
 - **最終更新:** 2023-03-27
 - **保管理由:** Udemy 教材での学習完了。コース内容を実践し、基本的な RPG の仕組みを習得したため保管。
+
+### [gas-schedule-creator](https://github.com/yasumorishima/gas-schedule-creator) 🔒 *(private, original version of the schedule tool)*
+- **言語:** Google Apps Script, HTML
+- **説明:** スケジュール一括作成のGASツール（初期版）
+- **保管理由:** 公開版の [gas-calendar-tool](https://github.com/yasumorishima/gas-calendar-tool) に引き継ぎ済み（自動デプロイ付き）。最終更新 2026-07-02。
+
+### [document-extraction-lab-archive](https://github.com/yasumorishima/document-extraction-lab-archive) 🔒 *(private, earlier copy of the lab)*
+- **言語:** Python
+- **説明:** PDF・スキャン・画像からのデータ抽出の実験とノウハウ（旧版）
+- **保管理由:** 内容は公開版の [document-extraction-lab](https://github.com/yasumorishima/document-extraction-lab) に含まれている。
+
+### [raspi-server](https://github.com/yasumorishima/raspi-server) 🔒 *(private, old Raspberry Pi server scripts)*
+- **言語:** Python
+- **説明:** Raspberry Pi 上のサーバー用スクリプト（streamlit-keepalive など）
+- **保管理由:** keepalive は [wbc-scouting](https://github.com/yasumorishima/wbc-scouting) の GitHub Actions に移行、構成の記録は [rpi5-infra](https://github.com/yasumorishima/rpi5-infra) 🔒 に集約。最終更新 2026-02。
+
+### [pypi-packages](https://github.com/yasumorishima/pypi-packages)
+- **説明:** PyPI パッケージの一覧・管理用リポジトリ
+- **保管理由:** 同じ6件の一覧はプロフィールの [PyPI Packages](https://github.com/yasumorishima#-pypi-packages) 節にあり、こちらの版情報は 2026-02 時点のまま。
+
+### [zundamon-video](https://github.com/yasumorishima/zundamon-video) 🔒 *(private, video template)*
+- **言語:** TypeScript
+- **説明:** Remotion + VOICEVOX の動画テンプレート
+- **保管理由:** 2026-02-08 からアーカイブとして保管中。
