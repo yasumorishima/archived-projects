@@ -32,7 +32,7 @@
 - **技術スタック:** Python, Selenium, webdriver-manager
 - **保管理由:** 業務自動化プロジェクトとして実装・運用済み。現在は優先度が下がったため保管。
 
-### [business-automation-workflow](https://github.com/yasumorishima/business-automation-workflow)
+### business-automation-workflow（private）
 - **言語:** Python, Google Apps Script, VBA
 - **説明:** End-to-end automation: Gmail PDF extraction → Excel conversion (VBA + Power Query) → Google Sheets aggregation → Python data integration.（メール添付PDF処理からデータ統合までのエンドツーエンド自動化）
 - **技術スタック:** Google Apps Script, VBA, Power Query, Python, pandas
